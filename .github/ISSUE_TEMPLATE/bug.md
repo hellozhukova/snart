@@ -7,13 +7,17 @@ assignees: ''
 ---
 
 ## Summary
+
 <!-- What happened, and what did you expect to happen? -->
 
 ## Steps to reproduce
-1. 
+
+1.
 
 ## Acceptance criteria
-- [ ] 
+
+- [ ]
 
 ## Notes
+
 <!-- Browser, device, screenshots. Remove if not needed. -->
