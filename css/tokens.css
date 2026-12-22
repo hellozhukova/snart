@@ -1,0 +1,53 @@
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('../assets/fonts/schibsted-grotesk.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colors */
+  --color-bg: #ffffff;
+  --color-surface: #eef0ed;
+  --color-text: #0e1110;
+  --color-text-muted: #5a615c;
+  --color-border: #dfe3de;
+  --color-border-strong: #868d87;
+  --color-primary: #0e1110;
+  --color-on-primary: #ffffff;
+  --color-accent: #ffb21a;
+  --gradient-accent: linear-gradient(115deg, #fff8c4, #ffd08a);
+
+  /* Status colors */
+  --color-delay: #8f4700;
+  --color-cancelled: #b3202a;
+
+  /* Typography */
+  --font-family-base: 'Schibsted Grotesk', system-ui, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.75rem;
+  --font-size-2xl: 2.875rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+  --line-height-base: 1.35;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Border radius */
+  --radius-sm: 0.75rem;
+  --radius-md: 1.125rem;
+  --radius-lg: 1.5rem;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgb(14 17 16 / 0.08);
+}
