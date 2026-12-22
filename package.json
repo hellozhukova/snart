@@ -1,0 +1,22 @@
+{
+  "name": "snart",
+  "version": "0.1.0",
+  "description": "Real-time public transport departures in Norway, powered by the Entur API.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Polina Zhukova",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}
