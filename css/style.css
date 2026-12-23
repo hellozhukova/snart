@@ -12,3 +12,148 @@ body {
   font-size: var(--font-size-md);
   line-height: var(--line-height-base);
 }
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+/* Layout */
+.container {
+  width: 100%;
+  max-width: var(--color-width);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+/* Header */
+.header {
+  padding-block: var(--space-4);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.header__name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Search */
+.search {
+  padding-block: var(--space-4) var(--space-8);
+}
+
+.search__title {
+  margin-bottom: var(--space-6);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.15;
+}
+
+.search__label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-weight: var(--font-weight-medium);
+}
+
+.search__input {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.search__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.search__input::focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+/* Departure board */
+.board__title {
+  margin-bottom: var(--space-4);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+}
+
+.departures {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.departure {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.departure__line {
+  min-width: 3rem;
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+}
+
+.departure__info {
+  flex: 1;
+}
+
+.departure__details,
+.departure__clock {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.departure__time {
+  text-align: right;
+}
+
+/* Next departure */
+.departure--next {
+  padding-block: var(--space-6);
+  border-color: transparent;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-accent) border-box;
+}
+
+.departure--next .departure__line {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.departure--next .departure__countdown {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.15;
+}
+
+.departure--next .departure__details,
+.departure--next .departure__clock {
+  color: var(--color-text);
+}
+
+/* Footer */
+.footer {
+  padding-block: var(--space-8) var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}

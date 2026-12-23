@@ -14,10 +14,79 @@
     <script type="module" src="js/main.js"></script>
   </head>
   <body>
-    <main>
-      <img src="assets/logo.svg" alt="" width="64" height="64" />
-      <h1>Snart</h1>
-      <p id="status"></p>
+    <header class="header">
+      <div class="container header__inner">
+        <img src="assets/logo.svg" alt="" width="40" height="40" />
+        <span class="header__name">Snart</span>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="search">
+        <h1 class="search__title">Where are you leaving from?</h1>
+        <label class="search__label" for="stop-input">Stop name</label>
+        <input
+          type="search"
+          class="search__input"
+          id="stop-input"
+          placeholder="Search for a stop"
+          autocomplete="off"
+        />
+      </section>
+
+      <section class="board">
+        <h2 class="board__title" id="stop-name"></h2>
+        <ul class="departures">
+          <li class="departure departure--next">
+            <span class="departure__line">1</span>
+            <div class="departure__info">
+              <p class="departure__destination">Strindheim</p>
+              <p class="departure__details">Bus, platform A</p>
+            </div>
+            <div class="departure__time">
+              <p class="departure__countdown">2 min</p>
+              <time class="departure__clock" datetime="11:32">11:32</time>
+            </div>
+          </li>
+          <li class="departure">
+            <span class="departure__line">3</span>
+            <div class="departure__info">
+              <p class="departure__destination">Øya</p>
+              <p class="departure__details">Bus, platform B</p>
+            </div>
+            <div class="departure__time">
+              <p class="departure__countdown">7 min</p>
+              <time class="departure__clock" datetime="11:37">11:37</time>
+            </div>
+          </li>
+          <li class="departure">
+            <span class="departure__line">12</span>
+            <div class="departure__info">
+              <p class="departure__destination">Åsvang</p>
+              <p class="departure__details">Bus, platform A</p>
+            </div>
+            <div class="departure__time">
+              <p class="departure__countdown">11 min</p>
+              <time class="departure__clock" datetime="11:41">11:41</time>
+            </div>
+          </li>
+          <li class="departure">
+            <span class="departure__line">R70</span>
+            <div class="departure__info">
+              <p class="departure__destination">Værnes</p>
+              <p class="departure__details">Train, platform 3</p>
+            </div>
+            <div class="departure__time">
+              <p class="departure__countdown">28 min</p>
+              <time class="departure__clock" datetime="11:58">11:58</time>
+            </div>
+          </li>
+        </ul>
+      </section>
     </main>
+
+    <footer class="footer">
+      <p class="container">Data: Entur</p>
+    </footer>
   </body>
 </html>

@@ -50,4 +50,7 @@
 
   /* Shadows */
   --shadow-card: 0 2px 8px rgb(14 17 16 / 0.08);
+
+  /* Layout */
+  --container-width: 40rem;
 }
