@@ -23,7 +23,7 @@ ul {
 /* Layout */
 .container {
   width: 100%;
-  max-width: var(--color-width);
+  max-width: var(--container-width);
   margin-inline: auto;
   padding-inline: var(--space-4);
 }
@@ -76,7 +76,7 @@ ul {
   color: var(--color-text-muted);
 }
 
-.search__input::focus-visible {
+.search__input:focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 1px;
 }
